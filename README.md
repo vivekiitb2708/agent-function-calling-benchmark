@@ -1,5 +1,7 @@
 # AI Agent & Function Calling Evaluation Framework
 
+[![Python Tests](https://github.com/vivekiitb2708/agent-function-calling-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/agent-function-calling-benchmark/actions/workflows/tests.yml)
+
 A dependency-free Python benchmark for evaluating recorded function-call traces against deterministic references. This AI-assisted portfolio starter is designed for learning and extension, not a claim of independent professional engineering or live-model performance.
 
 ## Quick start (Python 3.10+)
@@ -47,7 +49,7 @@ Use a JSON number for numerical answers, a string for textual answers, and an em
 - `data/prompts.json`: answer-free input for model evaluation.
 - `data/demo_report.json`: synthetic demonstration results.
 - `tests/test_evaluator.py`: automated correctness and failure-path tests.
-- `.github/workflows/tests.yml`: CI configuration (remote execution not verified).
+- `.github/workflows/tests.yml`: CI configuration (successful GitHub Actions run verified).
 - `LEARNING_GUIDE.md`: walkthrough, interview preparation and personal contribution exercises.
 
 ## Limitations
@@ -57,3 +59,8 @@ The data is templated, small and public; this is not a hidden generalization ben
 ## Contributions
 
 Initial implementation, synthetic data and tests were generated with AI assistance. Add a dated record of your own modifications, tests and analysis as you complete the learning exercises. Keep this provenance accurate.
+
+
+## Continuous integration
+
+Successful GitHub Actions run verified; synthetic demo is not model accuracy. The badge above tracks the current workflow; passing tests do not establish real-world model performance or independent authorship.
