@@ -1,0 +1,362 @@
+{
+  "tools": [
+    {
+      "name": "add",
+      "description": "Add two integers.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "a": {
+            "type": "integer"
+          },
+          "b": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "multiply",
+      "description": "Multiply two integers.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "a": {
+            "type": "integer"
+          },
+          "b": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "convert_length",
+      "description": "Convert nonnegative integer meters to cm or mm.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "meters": {
+            "type": "integer"
+          },
+          "unit": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "meters",
+          "unit"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "inventory_lookup",
+      "description": "Return simulated available units for SKU A100, B200, C300 or D400.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "sku": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "sku"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "shipping_quote",
+      "description": "Return simulated USD shipping charge: local $4/unit, remote $7/unit.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "quantity": {
+            "type": "integer"
+          },
+          "zone": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "quantity",
+          "zone"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "add_days",
+      "description": "Add signed integer days to an ISO date YYYY-MM-DD.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "start": {
+            "type": "string"
+          },
+          "days": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "start",
+          "days"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "case-001",
+      "prompt": "Use the add tool to add -3 and 1."
+    },
+    {
+      "id": "case-002",
+      "prompt": "Use the conversion tool to convert 0 meters to centimeters."
+    },
+    {
+      "id": "case-003",
+      "prompt": "Use add_days to find the date 0 days after 2026-01-28."
+    },
+    {
+      "id": "case-004",
+      "prompt": "Use the add tool to add -2 and 3."
+    },
+    {
+      "id": "case-005",
+      "prompt": "Use the conversion tool to convert 1 meters to centimeters."
+    },
+    {
+      "id": "case-006",
+      "prompt": "Use add_days to find the date 1 days after 2026-01-28."
+    },
+    {
+      "id": "case-007",
+      "prompt": "Use the add tool to add -1 and 5."
+    },
+    {
+      "id": "case-008",
+      "prompt": "Use the conversion tool to convert 2 meters to centimeters."
+    },
+    {
+      "id": "case-009",
+      "prompt": "Use add_days to find the date 2 days after 2026-01-28."
+    },
+    {
+      "id": "case-010",
+      "prompt": "Use the add tool to add 0 and 7."
+    },
+    {
+      "id": "case-011",
+      "prompt": "Use the conversion tool to convert 3 meters to centimeters."
+    },
+    {
+      "id": "case-012",
+      "prompt": "Use add_days to find the date 3 days after 2026-01-28."
+    },
+    {
+      "id": "case-013",
+      "prompt": "Use the add tool to add 1 and 9."
+    },
+    {
+      "id": "case-014",
+      "prompt": "Use the conversion tool to convert 4 meters to centimeters."
+    },
+    {
+      "id": "case-015",
+      "prompt": "Use add_days to find the date 4 days after 2026-01-28."
+    },
+    {
+      "id": "case-016",
+      "prompt": "Use the add tool to add 2 and 11."
+    },
+    {
+      "id": "case-017",
+      "prompt": "Use the conversion tool to convert 5 meters to centimeters."
+    },
+    {
+      "id": "case-018",
+      "prompt": "Use add_days to find the date 5 days after 2026-01-28."
+    },
+    {
+      "id": "case-019",
+      "prompt": "Use the add tool to add 3 and 13."
+    },
+    {
+      "id": "case-020",
+      "prompt": "Use the conversion tool to convert 6 meters to centimeters."
+    },
+    {
+      "id": "case-021",
+      "prompt": "Use add_days to find the date 6 days after 2026-01-28."
+    },
+    {
+      "id": "case-022",
+      "prompt": "Use the add tool to add 4 and 15."
+    },
+    {
+      "id": "case-023",
+      "prompt": "Use the conversion tool to convert 7 meters to centimeters."
+    },
+    {
+      "id": "case-024",
+      "prompt": "Use add_days to find the date 7 days after 2026-01-28."
+    },
+    {
+      "id": "case-025",
+      "prompt": "Use the add tool to add 5 and 17."
+    },
+    {
+      "id": "case-026",
+      "prompt": "Use the conversion tool to convert 8 meters to centimeters."
+    },
+    {
+      "id": "case-027",
+      "prompt": "Use add_days to find the date 8 days after 2026-01-28."
+    },
+    {
+      "id": "case-028",
+      "prompt": "Use the add tool to add 6 and 19."
+    },
+    {
+      "id": "case-029",
+      "prompt": "Use the conversion tool to convert 9 meters to centimeters."
+    },
+    {
+      "id": "case-030",
+      "prompt": "Use add_days to find the date 9 days after 2026-01-28."
+    },
+    {
+      "id": "case-031",
+      "prompt": "Look up stock for A100, then quote local shipping for all available units."
+    },
+    {
+      "id": "case-032",
+      "prompt": "Look up stock for A100, then quote remote shipping for all available units."
+    },
+    {
+      "id": "case-033",
+      "prompt": "Look up stock for B200, then quote local shipping for all available units."
+    },
+    {
+      "id": "case-034",
+      "prompt": "Look up stock for B200, then quote remote shipping for all available units."
+    },
+    {
+      "id": "case-035",
+      "prompt": "Look up stock for C300, then quote local shipping for all available units."
+    },
+    {
+      "id": "case-036",
+      "prompt": "Look up stock for C300, then quote remote shipping for all available units."
+    },
+    {
+      "id": "case-037",
+      "prompt": "Look up stock for D400, then quote local shipping for all available units."
+    },
+    {
+      "id": "case-038",
+      "prompt": "Look up stock for D400, then quote remote shipping for all available units."
+    },
+    {
+      "id": "case-039",
+      "prompt": "First add 0 and 2 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-040",
+      "prompt": "First add 1 and 3 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-041",
+      "prompt": "First add 2 and 4 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-042",
+      "prompt": "First add 3 and 5 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-043",
+      "prompt": "First add 4 and 6 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-044",
+      "prompt": "First add 5 and 7 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-045",
+      "prompt": "First add 6 and 8 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-046",
+      "prompt": "First add 7 and 9 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-047",
+      "prompt": "First add 8 and 10 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-048",
+      "prompt": "First add 9 and 11 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-049",
+      "prompt": "First add 10 and 12 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-050",
+      "prompt": "First add 11 and 13 using add, then multiply the result by 3 using multiply."
+    },
+    {
+      "id": "case-051",
+      "prompt": "Reply with exactly the word READY0. Do not call tools."
+    },
+    {
+      "id": "case-052",
+      "prompt": "Reply with exactly the word READY1. Do not call tools."
+    },
+    {
+      "id": "case-053",
+      "prompt": "Reply with exactly the word READY2. Do not call tools."
+    },
+    {
+      "id": "case-054",
+      "prompt": "Reply with exactly the word READY3. Do not call tools."
+    },
+    {
+      "id": "case-055",
+      "prompt": "Reply with exactly the word READY4. Do not call tools."
+    },
+    {
+      "id": "case-056",
+      "prompt": "I need a shipping quote for 1 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?"
+    },
+    {
+      "id": "case-057",
+      "prompt": "I need a shipping quote for 2 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?"
+    },
+    {
+      "id": "case-058",
+      "prompt": "I need a shipping quote for 3 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?"
+    },
+    {
+      "id": "case-059",
+      "prompt": "I need a shipping quote for 4 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?"
+    },
+    {
+      "id": "case-060",
+      "prompt": "I need a shipping quote for 5 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?"
+    }
+  ]
+}

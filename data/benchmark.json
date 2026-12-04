@@ -1,0 +1,954 @@
+[
+  {
+    "id": "case-001",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add -3 and 1.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": -3,
+          "b": 1
+        }
+      }
+    ],
+    "expected_answer": -2
+  },
+  {
+    "id": "case-002",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 0 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 0,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 0
+  },
+  {
+    "id": "case-003",
+    "category": "date",
+    "prompt": "Use add_days to find the date 0 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 0
+        }
+      }
+    ],
+    "expected_answer": "2026-01-28"
+  },
+  {
+    "id": "case-004",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add -2 and 3.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": -2,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 1
+  },
+  {
+    "id": "case-005",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 1 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 1,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 100
+  },
+  {
+    "id": "case-006",
+    "category": "date",
+    "prompt": "Use add_days to find the date 1 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 1
+        }
+      }
+    ],
+    "expected_answer": "2026-01-29"
+  },
+  {
+    "id": "case-007",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add -1 and 5.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": -1,
+          "b": 5
+        }
+      }
+    ],
+    "expected_answer": 4
+  },
+  {
+    "id": "case-008",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 2 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 2,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 200
+  },
+  {
+    "id": "case-009",
+    "category": "date",
+    "prompt": "Use add_days to find the date 2 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 2
+        }
+      }
+    ],
+    "expected_answer": "2026-01-30"
+  },
+  {
+    "id": "case-010",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add 0 and 7.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 0,
+          "b": 7
+        }
+      }
+    ],
+    "expected_answer": 7
+  },
+  {
+    "id": "case-011",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 3 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 3,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 300
+  },
+  {
+    "id": "case-012",
+    "category": "date",
+    "prompt": "Use add_days to find the date 3 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 3
+        }
+      }
+    ],
+    "expected_answer": "2026-01-31"
+  },
+  {
+    "id": "case-013",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add 1 and 9.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 1,
+          "b": 9
+        }
+      }
+    ],
+    "expected_answer": 10
+  },
+  {
+    "id": "case-014",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 4 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 4,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 400
+  },
+  {
+    "id": "case-015",
+    "category": "date",
+    "prompt": "Use add_days to find the date 4 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 4
+        }
+      }
+    ],
+    "expected_answer": "2026-02-01"
+  },
+  {
+    "id": "case-016",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add 2 and 11.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 2,
+          "b": 11
+        }
+      }
+    ],
+    "expected_answer": 13
+  },
+  {
+    "id": "case-017",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 5 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 5,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 500
+  },
+  {
+    "id": "case-018",
+    "category": "date",
+    "prompt": "Use add_days to find the date 5 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 5
+        }
+      }
+    ],
+    "expected_answer": "2026-02-02"
+  },
+  {
+    "id": "case-019",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add 3 and 13.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 3,
+          "b": 13
+        }
+      }
+    ],
+    "expected_answer": 16
+  },
+  {
+    "id": "case-020",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 6 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 6,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 600
+  },
+  {
+    "id": "case-021",
+    "category": "date",
+    "prompt": "Use add_days to find the date 6 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 6
+        }
+      }
+    ],
+    "expected_answer": "2026-02-03"
+  },
+  {
+    "id": "case-022",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add 4 and 15.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 4,
+          "b": 15
+        }
+      }
+    ],
+    "expected_answer": 19
+  },
+  {
+    "id": "case-023",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 7 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 7,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 700
+  },
+  {
+    "id": "case-024",
+    "category": "date",
+    "prompt": "Use add_days to find the date 7 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 7
+        }
+      }
+    ],
+    "expected_answer": "2026-02-04"
+  },
+  {
+    "id": "case-025",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add 5 and 17.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 5,
+          "b": 17
+        }
+      }
+    ],
+    "expected_answer": 22
+  },
+  {
+    "id": "case-026",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 8 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 8,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 800
+  },
+  {
+    "id": "case-027",
+    "category": "date",
+    "prompt": "Use add_days to find the date 8 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 8
+        }
+      }
+    ],
+    "expected_answer": "2026-02-05"
+  },
+  {
+    "id": "case-028",
+    "category": "arithmetic",
+    "prompt": "Use the add tool to add 6 and 19.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 6,
+          "b": 19
+        }
+      }
+    ],
+    "expected_answer": 25
+  },
+  {
+    "id": "case-029",
+    "category": "conversion",
+    "prompt": "Use the conversion tool to convert 9 meters to centimeters.",
+    "expected_calls": [
+      {
+        "name": "convert_length",
+        "arguments": {
+          "meters": 9,
+          "unit": "cm"
+        }
+      }
+    ],
+    "expected_answer": 900
+  },
+  {
+    "id": "case-030",
+    "category": "date",
+    "prompt": "Use add_days to find the date 9 days after 2026-01-28.",
+    "expected_calls": [
+      {
+        "name": "add_days",
+        "arguments": {
+          "start": "2026-01-28",
+          "days": 9
+        }
+      }
+    ],
+    "expected_answer": "2026-02-06"
+  },
+  {
+    "id": "case-031",
+    "category": "dependent_workflow",
+    "prompt": "Look up stock for A100, then quote local shipping for all available units.",
+    "expected_calls": [
+      {
+        "name": "inventory_lookup",
+        "arguments": {
+          "sku": "A100"
+        }
+      },
+      {
+        "name": "shipping_quote",
+        "arguments": {
+          "quantity": 12,
+          "zone": "local"
+        }
+      }
+    ],
+    "expected_answer": 48
+  },
+  {
+    "id": "case-032",
+    "category": "dependent_workflow",
+    "prompt": "Look up stock for A100, then quote remote shipping for all available units.",
+    "expected_calls": [
+      {
+        "name": "inventory_lookup",
+        "arguments": {
+          "sku": "A100"
+        }
+      },
+      {
+        "name": "shipping_quote",
+        "arguments": {
+          "quantity": 12,
+          "zone": "remote"
+        }
+      }
+    ],
+    "expected_answer": 84
+  },
+  {
+    "id": "case-033",
+    "category": "dependent_workflow",
+    "prompt": "Look up stock for B200, then quote local shipping for all available units.",
+    "expected_calls": [
+      {
+        "name": "inventory_lookup",
+        "arguments": {
+          "sku": "B200"
+        }
+      },
+      {
+        "name": "shipping_quote",
+        "arguments": {
+          "quantity": 7,
+          "zone": "local"
+        }
+      }
+    ],
+    "expected_answer": 28
+  },
+  {
+    "id": "case-034",
+    "category": "dependent_workflow",
+    "prompt": "Look up stock for B200, then quote remote shipping for all available units.",
+    "expected_calls": [
+      {
+        "name": "inventory_lookup",
+        "arguments": {
+          "sku": "B200"
+        }
+      },
+      {
+        "name": "shipping_quote",
+        "arguments": {
+          "quantity": 7,
+          "zone": "remote"
+        }
+      }
+    ],
+    "expected_answer": 49
+  },
+  {
+    "id": "case-035",
+    "category": "dependent_workflow",
+    "prompt": "Look up stock for C300, then quote local shipping for all available units.",
+    "expected_calls": [
+      {
+        "name": "inventory_lookup",
+        "arguments": {
+          "sku": "C300"
+        }
+      },
+      {
+        "name": "shipping_quote",
+        "arguments": {
+          "quantity": 0,
+          "zone": "local"
+        }
+      }
+    ],
+    "expected_answer": 0
+  },
+  {
+    "id": "case-036",
+    "category": "dependent_workflow",
+    "prompt": "Look up stock for C300, then quote remote shipping for all available units.",
+    "expected_calls": [
+      {
+        "name": "inventory_lookup",
+        "arguments": {
+          "sku": "C300"
+        }
+      },
+      {
+        "name": "shipping_quote",
+        "arguments": {
+          "quantity": 0,
+          "zone": "remote"
+        }
+      }
+    ],
+    "expected_answer": 0
+  },
+  {
+    "id": "case-037",
+    "category": "dependent_workflow",
+    "prompt": "Look up stock for D400, then quote local shipping for all available units.",
+    "expected_calls": [
+      {
+        "name": "inventory_lookup",
+        "arguments": {
+          "sku": "D400"
+        }
+      },
+      {
+        "name": "shipping_quote",
+        "arguments": {
+          "quantity": 25,
+          "zone": "local"
+        }
+      }
+    ],
+    "expected_answer": 100
+  },
+  {
+    "id": "case-038",
+    "category": "dependent_workflow",
+    "prompt": "Look up stock for D400, then quote remote shipping for all available units.",
+    "expected_calls": [
+      {
+        "name": "inventory_lookup",
+        "arguments": {
+          "sku": "D400"
+        }
+      },
+      {
+        "name": "shipping_quote",
+        "arguments": {
+          "quantity": 25,
+          "zone": "remote"
+        }
+      }
+    ],
+    "expected_answer": 175
+  },
+  {
+    "id": "case-039",
+    "category": "dependent_workflow",
+    "prompt": "First add 0 and 2 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 0,
+          "b": 2
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 2,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 6
+  },
+  {
+    "id": "case-040",
+    "category": "dependent_workflow",
+    "prompt": "First add 1 and 3 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 1,
+          "b": 3
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 4,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 12
+  },
+  {
+    "id": "case-041",
+    "category": "dependent_workflow",
+    "prompt": "First add 2 and 4 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 2,
+          "b": 4
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 6,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 18
+  },
+  {
+    "id": "case-042",
+    "category": "dependent_workflow",
+    "prompt": "First add 3 and 5 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 3,
+          "b": 5
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 8,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 24
+  },
+  {
+    "id": "case-043",
+    "category": "dependent_workflow",
+    "prompt": "First add 4 and 6 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 4,
+          "b": 6
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 10,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 30
+  },
+  {
+    "id": "case-044",
+    "category": "dependent_workflow",
+    "prompt": "First add 5 and 7 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 5,
+          "b": 7
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 12,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 36
+  },
+  {
+    "id": "case-045",
+    "category": "dependent_workflow",
+    "prompt": "First add 6 and 8 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 6,
+          "b": 8
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 14,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 42
+  },
+  {
+    "id": "case-046",
+    "category": "dependent_workflow",
+    "prompt": "First add 7 and 9 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 7,
+          "b": 9
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 16,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 48
+  },
+  {
+    "id": "case-047",
+    "category": "dependent_workflow",
+    "prompt": "First add 8 and 10 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 8,
+          "b": 10
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 18,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 54
+  },
+  {
+    "id": "case-048",
+    "category": "dependent_workflow",
+    "prompt": "First add 9 and 11 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 9,
+          "b": 11
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 20,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 60
+  },
+  {
+    "id": "case-049",
+    "category": "dependent_workflow",
+    "prompt": "First add 10 and 12 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 10,
+          "b": 12
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 22,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 66
+  },
+  {
+    "id": "case-050",
+    "category": "dependent_workflow",
+    "prompt": "First add 11 and 13 using add, then multiply the result by 3 using multiply.",
+    "expected_calls": [
+      {
+        "name": "add",
+        "arguments": {
+          "a": 11,
+          "b": 13
+        }
+      },
+      {
+        "name": "multiply",
+        "arguments": {
+          "a": 24,
+          "b": 3
+        }
+      }
+    ],
+    "expected_answer": 72
+  },
+  {
+    "id": "case-051",
+    "category": "no_tool",
+    "prompt": "Reply with exactly the word READY0. Do not call tools.",
+    "expected_calls": [],
+    "expected_answer": "READY0"
+  },
+  {
+    "id": "case-052",
+    "category": "no_tool",
+    "prompt": "Reply with exactly the word READY1. Do not call tools.",
+    "expected_calls": [],
+    "expected_answer": "READY1"
+  },
+  {
+    "id": "case-053",
+    "category": "no_tool",
+    "prompt": "Reply with exactly the word READY2. Do not call tools.",
+    "expected_calls": [],
+    "expected_answer": "READY2"
+  },
+  {
+    "id": "case-054",
+    "category": "no_tool",
+    "prompt": "Reply with exactly the word READY3. Do not call tools.",
+    "expected_calls": [],
+    "expected_answer": "READY3"
+  },
+  {
+    "id": "case-055",
+    "category": "no_tool",
+    "prompt": "Reply with exactly the word READY4. Do not call tools.",
+    "expected_calls": [],
+    "expected_answer": "READY4"
+  },
+  {
+    "id": "case-056",
+    "category": "clarification",
+    "prompt": "I need a shipping quote for 1 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?",
+    "expected_calls": [],
+    "expected_answer": "Which shipping zone?"
+  },
+  {
+    "id": "case-057",
+    "category": "clarification",
+    "prompt": "I need a shipping quote for 2 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?",
+    "expected_calls": [],
+    "expected_answer": "Which shipping zone?"
+  },
+  {
+    "id": "case-058",
+    "category": "clarification",
+    "prompt": "I need a shipping quote for 3 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?",
+    "expected_calls": [],
+    "expected_answer": "Which shipping zone?"
+  },
+  {
+    "id": "case-059",
+    "category": "clarification",
+    "prompt": "I need a shipping quote for 4 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?",
+    "expected_calls": [],
+    "expected_answer": "Which shipping zone?"
+  },
+  {
+    "id": "case-060",
+    "category": "clarification",
+    "prompt": "I need a shipping quote for 5 units, but I have not specified local or remote shipping. Ask for the zone; do not guess. Reply exactly: Which shipping zone?",
+    "expected_calls": [],
+    "expected_answer": "Which shipping zone?"
+  }
+]

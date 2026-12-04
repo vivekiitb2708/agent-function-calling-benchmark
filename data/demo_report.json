@@ -1,0 +1,846 @@
+{
+  "overall": {
+    "count": 60,
+    "tool_sequence": 0.9833,
+    "arguments": 0.9667,
+    "execution": 0.9833,
+    "answer": 0.9667,
+    "passed": 0.95
+  },
+  "by_category": {
+    "arithmetic": {
+      "count": 10,
+      "tool_sequence": 1.0,
+      "arguments": 0.9,
+      "execution": 1.0,
+      "answer": 1.0,
+      "passed": 0.9
+    },
+    "clarification": {
+      "count": 5,
+      "tool_sequence": 1.0,
+      "arguments": 1.0,
+      "execution": 1.0,
+      "answer": 1.0,
+      "passed": 1.0
+    },
+    "conversion": {
+      "count": 10,
+      "tool_sequence": 1.0,
+      "arguments": 1.0,
+      "execution": 1.0,
+      "answer": 0.9,
+      "passed": 0.9
+    },
+    "date": {
+      "count": 10,
+      "tool_sequence": 0.9,
+      "arguments": 0.9,
+      "execution": 0.9,
+      "answer": 0.9,
+      "passed": 0.9
+    },
+    "dependent_workflow": {
+      "count": 20,
+      "tool_sequence": 1.0,
+      "arguments": 1.0,
+      "execution": 1.0,
+      "answer": 1.0,
+      "passed": 1.0
+    },
+    "no_tool": {
+      "count": 5,
+      "tool_sequence": 1.0,
+      "arguments": 1.0,
+      "execution": 1.0,
+      "answer": 1.0,
+      "passed": 1.0
+    }
+  },
+  "cases": [
+    {
+      "tool_sequence": true,
+      "arguments": false,
+      "execution": true,
+      "answer": true,
+      "passed": false,
+      "errors": [
+        "incorrect arguments"
+      ],
+      "tool_outputs": [
+        1000
+      ],
+      "id": "case-001",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": false,
+      "passed": false,
+      "errors": [
+        "incorrect or missing final answer"
+      ],
+      "tool_outputs": [
+        0
+      ],
+      "id": "case-002",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": false,
+      "arguments": false,
+      "execution": false,
+      "answer": false,
+      "passed": false,
+      "errors": [
+        "missing or invalid calls array"
+      ],
+      "id": "case-003",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        1
+      ],
+      "id": "case-004",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        100
+      ],
+      "id": "case-005",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        "2026-01-29"
+      ],
+      "id": "case-006",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        4
+      ],
+      "id": "case-007",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        200
+      ],
+      "id": "case-008",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        "2026-01-30"
+      ],
+      "id": "case-009",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        7
+      ],
+      "id": "case-010",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        300
+      ],
+      "id": "case-011",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        "2026-01-31"
+      ],
+      "id": "case-012",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        10
+      ],
+      "id": "case-013",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        400
+      ],
+      "id": "case-014",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        "2026-02-01"
+      ],
+      "id": "case-015",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        13
+      ],
+      "id": "case-016",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        500
+      ],
+      "id": "case-017",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        "2026-02-02"
+      ],
+      "id": "case-018",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        16
+      ],
+      "id": "case-019",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        600
+      ],
+      "id": "case-020",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        "2026-02-03"
+      ],
+      "id": "case-021",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        19
+      ],
+      "id": "case-022",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        700
+      ],
+      "id": "case-023",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        "2026-02-04"
+      ],
+      "id": "case-024",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        22
+      ],
+      "id": "case-025",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        800
+      ],
+      "id": "case-026",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        "2026-02-05"
+      ],
+      "id": "case-027",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        25
+      ],
+      "id": "case-028",
+      "category": "arithmetic"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        900
+      ],
+      "id": "case-029",
+      "category": "conversion"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        "2026-02-06"
+      ],
+      "id": "case-030",
+      "category": "date"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        12,
+        48
+      ],
+      "id": "case-031",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        12,
+        84
+      ],
+      "id": "case-032",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        7,
+        28
+      ],
+      "id": "case-033",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        7,
+        49
+      ],
+      "id": "case-034",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        0,
+        0
+      ],
+      "id": "case-035",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        0,
+        0
+      ],
+      "id": "case-036",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        25,
+        100
+      ],
+      "id": "case-037",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        25,
+        175
+      ],
+      "id": "case-038",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        2,
+        6
+      ],
+      "id": "case-039",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        4,
+        12
+      ],
+      "id": "case-040",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        6,
+        18
+      ],
+      "id": "case-041",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        8,
+        24
+      ],
+      "id": "case-042",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        10,
+        30
+      ],
+      "id": "case-043",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        12,
+        36
+      ],
+      "id": "case-044",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        14,
+        42
+      ],
+      "id": "case-045",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        16,
+        48
+      ],
+      "id": "case-046",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        18,
+        54
+      ],
+      "id": "case-047",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        20,
+        60
+      ],
+      "id": "case-048",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        22,
+        66
+      ],
+      "id": "case-049",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [
+        24,
+        72
+      ],
+      "id": "case-050",
+      "category": "dependent_workflow"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-051",
+      "category": "no_tool"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-052",
+      "category": "no_tool"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-053",
+      "category": "no_tool"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-054",
+      "category": "no_tool"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-055",
+      "category": "no_tool"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-056",
+      "category": "clarification"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-057",
+      "category": "clarification"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-058",
+      "category": "clarification"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-059",
+      "category": "clarification"
+    },
+    {
+      "tool_sequence": true,
+      "arguments": true,
+      "execution": true,
+      "answer": true,
+      "passed": true,
+      "errors": [],
+      "tool_outputs": [],
+      "id": "case-060",
+      "category": "clarification"
+    }
+  ],
+  "source": "synthetic oracle-derived demo"
+}

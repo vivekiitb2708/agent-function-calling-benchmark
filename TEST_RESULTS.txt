@@ -1,0 +1,22 @@
+test_boolean_rejected (test_evaluator.BenchmarkTests.test_boolean_rejected) ... ok
+test_correct_trace (test_evaluator.BenchmarkTests.test_correct_trace) ... ok
+test_dataset_reproducibility (test_evaluator.BenchmarkTests.test_dataset_reproducibility) ... ok
+test_dataset_size (test_evaluator.BenchmarkTests.test_dataset_size) ... ok
+test_demo_metrics (test_evaluator.BenchmarkTests.test_demo_metrics) ... ok
+test_extra_argument_rejected (test_evaluator.BenchmarkTests.test_extra_argument_rejected) ... ok
+test_invalid_domain (test_evaluator.BenchmarkTests.test_invalid_domain) ... ok
+test_malformed_trace (test_evaluator.BenchmarkTests.test_malformed_trace) ... ok
+test_missing_response (test_evaluator.BenchmarkTests.test_missing_response) ... ok
+test_no_tool (test_evaluator.BenchmarkTests.test_no_tool) ... ok
+test_reference_execution (test_evaluator.BenchmarkTests.test_reference_execution) ... ok
+test_schema (test_evaluator.BenchmarkTests.test_schema) ... ok
+test_unknown_id (test_evaluator.BenchmarkTests.test_unknown_id) ... ok
+test_workflow_order (test_evaluator.BenchmarkTests.test_workflow_order) ... ok
+test_wrong_answer (test_evaluator.BenchmarkTests.test_wrong_answer) ... ok
+test_wrong_argument (test_evaluator.BenchmarkTests.test_wrong_argument) ... ok
+test_wrong_tool (test_evaluator.BenchmarkTests.test_wrong_tool) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.003s
+
+OK
