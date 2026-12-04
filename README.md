@@ -4,6 +4,54 @@
 
 A dependency-free Python benchmark for evaluating recorded function-call traces against deterministic references. This AI-assisted portfolio starter is designed for learning and extension, not a claim of independent professional engineering or live-model performance.
 
+## Interactive web dashboard — TraceLab
+
+Explore all 60 benchmark scenarios, category-level performance, the five scoring metrics, and individual failure cases. The interactive JSON trace playground compares tool order, arguments and final answers and exports candidate submissions for the Python evaluator.
+
+### Run locally
+
+From the repository root:
+
+```sh
+python -m http.server 8001 --bind 127.0.0.1
+```
+
+Open [http://127.0.0.1:8001/web/](http://127.0.0.1:8001/web/). No packages or API keys required.
+
+### Demo metrics
+
+| Metric | Synthetic demo |
+|---|---:|
+| Full task pass | 57/60 (95%) |
+| Tool sequence | 59/60 |
+| Arguments | 58/60 |
+| Execution | 59/60 |
+| Final answer | 58/60 |
+
+These are oracle-derived traces with three injected errors, not measured LLM performance.
+
+### Architecture
+
+```mermaid
+flowchart LR
+ A[Benchmark JSON] --> B[Python evaluator]
+ C[Candidate trace] --> B
+ B --> D[Evaluation report]
+ D --> E[Web dashboard]
+ A --> E
+ E --> F[Candidate JSON export]
+ F --> B
+```
+
+The browser comparison does not execute tools and JavaScript cannot distinguish JSON integers from equivalent floating-point values; use the Python evaluator for authoritative scores. All inputs remain local to the browser. The public dataset is not a hidden test set.
+
+Run `node web/test.js` (Node.js 22 recommended) to check browser comparison logic against all reference traces and four negative checks. Browser visual testing is separate.
+
+### Public hosting
+
+Enable GitHub Pages in repository Settings → Pages → Deploy from a branch → main → / (root). The dashboard path after deployment is `/agent-function-calling-benchmark/web/`. The site is static and needs no backend. Do not publish private model traces or secrets.
+
+
 ## Quick start (Python 3.10+)
 
 Extract the project, open a terminal in the folder, then run:
