@@ -19,7 +19,7 @@ python -m http.server 8001 --bind 127.0.0.1
 Open [http://127.0.0.1:8001/web/](http://127.0.0.1:8001/web/). No packages or API keys required.
 
 ### Demo metrics
-
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_TraceLab-00897B?style=for-the-badge&logo=github)](https://vivekiitb2708.github.io/agent-function-calling-benchmark/web/)
 | Metric | Synthetic demo |
 |---|---:|
 | Full task pass | 57/60 (95%) |
