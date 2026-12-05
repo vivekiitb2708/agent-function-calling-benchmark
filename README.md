@@ -112,3 +112,7 @@ Initial implementation, synthetic data and tests were generated with AI assistan
 ## Continuous integration
 
 Successful GitHub Actions run verified; synthetic demo is not model accuracy. The badge above tracks the current workflow; passing tests do not establish real-world model performance or independent authorship.
+
+## Experimental extension
+
+[Add provenance-aware external trace comparison](docs/trace-collection.md). This opt-in extension retains the original benchmark and reports. Personal validation tasks are pending; no new real-model or human results are claimed.
